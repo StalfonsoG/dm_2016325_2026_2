@@ -7,7 +7,7 @@
 **Comercios activos:** Carulla, Jumbo y Olímpica  
 **Aplicación publicada:** <https://01a1d0a7-6ccf-190d-8d9e-288697a8dfdc.share.connect.posit.cloud/> (Posit Connect Cloud)  
 **Base:** `comparador_precios.sqlite`  
-**Documento del Taller 1:** `../Taller_Parcial1/Taller_Parcial1/taller_1.html`
+**Documento del Taller 1:** `../taller_1/taller_1.html`
 
 ---
 
