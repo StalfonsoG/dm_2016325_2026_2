@@ -47,7 +47,7 @@ Los resultados principales son:
 * La normalización redujo el vocabulario de `r fmt_num(res$vocabulario$terminos[1])` a `r fmt_num(res$vocabulario$terminos[3])` términos antes de agregar bigramas; el índice final de palabras tiene `r fmt_num(indice$tfidf$n_terminos)` términos y una densidad de `r fmt_pct(indice$tfidf$nnz / (indice$tfidf$n_docs * indice$tfidf$n_terminos), 2)`.
 * La extracción de atributos alcanzó **`r fmt_pct(res$atributos$exactitud[1])`** de exactitud en marca, **`r fmt_pct(res$atributos$exactitud[2])`** en contenido, **100 %** en unidad y **`r fmt_pct(res$atributos$exactitud[5])`** en variante sobre la referencia revisada a mano (88 anuncios, 55 evaluables en variante).
 * El buscador BM25 fue el mejor en la evaluación: **Precision@5 = `r fmt_num(res$resumen_consultas$p5[res$resumen_consultas$estrategia == "bm25"], 3)`** y **MRR@5 = `r fmt_num(res$resumen_consultas$mrr[res$resumen_consultas$estrategia == "bm25"], 3)`**, frente a `r fmt_num(res$resumen_consultas$p5[res$resumen_consultas$estrategia == "tfidf"], 3)` y `r fmt_num(res$resumen_consultas$mrr[res$resumen_consultas$estrategia == "tfidf"], 3)` de TF-IDF de palabras.
-* El emparejamiento propuso `r fmt_num(sum(res$umbral$n_propuestos[res$umbral$umbral == 0.75]))` pares con umbral 0,75 y generó `r fmt_num(res$grupos$grupos[1])` grupos presentes en los tres comercios; la revisión manual de 36 pares estimó una precisión de **`r fmt_pct(res$precision_manual)`**.
+* El emparejamiento propuso `r fmt_num(sum(res$umbral$n_propuestos[res$umbral$umbral == 0.75]))` pares con umbral 0,75 y generó `r fmt_num(res$grupos$grupos[1])` grupos presentes en los tres comercios; la revisión manual de 42 pares estimó una precisión de **`r fmt_pct(res$precision_manual)`**.
 * La agrupación temática eligió **8 grupos** por silueta e interpretabilidad; los grupos se compararon con las subcategorías de los comercios y muestran que "Chocolates" mezcla chocolate de mesa, barras, bombones y huevos de temporada.
 
 # Introducción
@@ -268,7 +268,7 @@ knitr::include_graphics("output/figuras/umbral.png")
 
 La referencia tiene 50 pares positivos (22 productos comparables; 14 con los tres comercios y 8 con dos). La precisión contra esta referencia es una **cota inferior**: la referencia solo contiene los productos comparables de los talleres anteriores y muchos pares correctos nuevos no están en ella. Por eso el umbral no se eligió solo por F1: se eligió **0,75** para conservar exhaustividad y luego se estimó la precisión con una revisión manual.
 
-Se revisaron 36 pares propuestos que no estaban en la referencia (pares de alta puntuación y pares cercanos al umbral), con las reglas de revisión en `evaluacion/pares_revisados.csv`. La revisión dio:
+Se revisaron 42 pares: 30 que no estaban en la referencia de comparables (pares de alta puntuación, pares cercanos al umbral y pares de grupos de tres comercios) y 12 de productos comparables que se usaron para validar la canasta. Las reglas de revisión están en `evaluacion/pares_revisados.csv`. La revisión dio:
 
 ```{r revision-tabla}
 kable(res$revision, col.names = c("Resultado", "Pares"),
@@ -284,7 +284,7 @@ kable(res$grupos, col.names = c("Cobertura", "Grupos", "Validados a mano"),
       caption = "Grupos automáticos por número de comercios.")
 ```
 
-El método encontró `r fmt_num(res$grupos$grupos[1])` grupos en los tres comercios y `r fmt_num(res$grupos$grupos[2])` en al menos dos. Frente a los 22 productos comparables manuales, la cobertura crece: 14 productos manuales tienen los tres comercios y el método propone 30 grupos con tres comercios. Diez grupos fueron validados a mano y están disponibles en la canasta; el resto queda como propuesta para revisión.
+El método encontró `r fmt_num(res$grupos$grupos[1])` grupos en los tres comercios y `r fmt_num(res$grupos$grupos[2])` en al menos dos. Frente a los 22 productos comparables manuales, la cobertura crece: 14 productos manuales tienen los tres comercios y el método propone 30 grupos con tres comercios. Doce grupos fueron validados a mano y están disponibles en la canasta; el resto queda como propuesta para revisión.
 
 ```{r app-emparejamiento, fig.cap="Pestaña Emparejamiento: equivalentes de un anuncio y grupos automáticos.", out.width="95%"}
 knitr::include_graphics("output/figuras/app_emparejamiento.png")
@@ -427,7 +427,7 @@ Las versiones de los paquetes están en `renv.lock`; las dependencias directas, 
 
 # Hallazgos
 
-1. **Cobertura del emparejamiento.** El método automático pasó de 22 productos comparables manuales a 30 grupos con los tres comercios y 172 grupos con al menos dos. Diez grupos fueron validados a mano y ya pueden agregarse a la canasta; la revisión de 36 pares estimó una precisión de 94,4 %. La canasta ampliada permite comparar, por ejemplo, las gomitas Grissly huellitas de 40 g en los tres comercios.
+1. **Cobertura del emparejamiento.** El método automático pasó de 22 productos comparables manuales a 30 grupos con los tres comercios y 172 grupos con al menos dos. Doce grupos fueron validados a mano y ya pueden agregarse a la canasta; la revisión de 42 pares estimó una precisión de 95,2 %. La canasta ampliada permite comparar, por ejemplo, las gomitas Grissly huellitas de 40 g en los tres comercios.
 
 2. **Qué comercio es más barato con la canasta ampliada.** En los grupos validados, Olímpica suele tener el precio unitario más bajo en gomitas y masmelos, mientras Carulla y Jumbo alternan en chocolates. La aplicación muestra el precio por 100 g o por unidad y marca la opción más barata solo dentro de la misma unidad; la canasta con grupos automáticos calcula el costo completo por comercio.
 

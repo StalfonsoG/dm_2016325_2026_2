@@ -2974,8 +2974,8 @@ variante).</li>
 y <strong><a href="mailto:MRR@5" class="email">MRR@5</a> =
 0,875</strong>, frente a 0,725 y 0,750 de TF-IDF de palabras.</li>
 <li>El emparejamiento propuso 383 pares con umbral 0,75 y generó 30
-grupos presentes en los tres comercios; la revisión manual de 36 pares
-estimó una precisión de <strong>94,4 %</strong>.</li>
+grupos presentes en los tres comercios; la revisión manual de 42 pares
+estimó una precisión de <strong>95,2 %</strong>.</li>
 <li>La agrupación temática eligió <strong>8 grupos</strong> por silueta
 e interpretabilidad; los grupos se compararon con las subcategorías de
 los comercios y muestran que “Chocolates” mezcla chocolate de mesa,
@@ -3534,23 +3534,23 @@ repeticiones de las 8 consultas de evaluación, fue:</p>
 <tr class="odd">
 <td align="left">bm25</td>
 <td align="left">bm25</td>
-<td align="right">4.5</td>
-<td align="right">14.8</td>
-<td align="right">91.0</td>
+<td align="right">5.1</td>
+<td align="right">15.3</td>
+<td align="right">98.9</td>
 </tr>
 <tr class="even">
 <td align="left">caracteres</td>
 <td align="left">caracteres</td>
-<td align="right">7.3</td>
-<td align="right">24.2</td>
-<td align="right">24.3</td>
+<td align="right">8.2</td>
+<td align="right">26.1</td>
+<td align="right">26.7</td>
 </tr>
 <tr class="odd">
 <td align="left">tfidf</td>
 <td align="left">tfidf</td>
-<td align="right">8.1</td>
-<td align="right">18.4</td>
-<td align="right">60.2</td>
+<td align="right">8.6</td>
+<td align="right">20.8</td>
+<td align="right">68.6</td>
 </tr>
 </tbody>
 </table>
@@ -3722,10 +3722,11 @@ productos comparables de los talleres anteriores y muchos pares
 correctos nuevos no están en ella. Por eso el umbral no se eligió solo
 por F1: se eligió <strong>0,75</strong> para conservar exhaustividad y
 luego se estimó la precisión con una revisión manual.</p>
-<p>Se revisaron 36 pares propuestos que no estaban en la referencia
-(pares de alta puntuación y pares cercanos al umbral), con las reglas de
-revisión en <code>evaluacion/pares_revisados.csv</code>. La revisión
-dio:</p>
+<p>Se revisaron 42 pares: 30 que no estaban en la referencia de
+comparables (pares de alta puntuación, pares cercanos al umbral y pares
+de grupos de tres comercios) y 12 de productos comparables que se usaron
+para validar la canasta. Las reglas de revisión están en
+<code>evaluacion/pares_revisados.csv</code>. La revisión dio:</p>
 <div class="sourceCode" id="cb14"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" tabindex="-1"></a><span class="fu">kable</span>(res<span class="sc">$</span>revision, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">&quot;Resultado&quot;</span>, <span class="st">&quot;Pares&quot;</span>),</span>
 <span id="cb14-2"><a href="#cb14-2" tabindex="-1"></a>      <span class="at">caption =</span> <span class="st">&quot;Revisión manual de pares propuestos.&quot;</span>)</span></code></pre></div>
 <table>
@@ -3739,7 +3740,7 @@ dio:</p>
 <tbody>
 <tr class="odd">
 <td align="left">validadas</td>
-<td align="right">34</td>
+<td align="right">40</td>
 </tr>
 <tr class="even">
 <td align="left">rechazadas</td>
@@ -3747,11 +3748,11 @@ dio:</p>
 </tr>
 <tr class="odd">
 <td align="left">total</td>
-<td align="right">36</td>
+<td align="right">42</td>
 </tr>
 </tbody>
 </table>
-<p>La precisión manual es <strong>94,4 %</strong>. Los dos pares
+<p>La precisión manual es <strong>95,2 %</strong>. Los dos pares
 rechazados corresponden a un anuncio de Jumbo que declara “sin azúcar” y
 otro que no, por lo que no se puede afirmar que sean la misma
 presentación. Los pares restantes son el mismo producto con nombres
@@ -3774,7 +3775,7 @@ equivalentes.</p>
 <tr class="odd">
 <td align="left">3 comercios</td>
 <td align="right">30</td>
-<td align="right">10</td>
+<td align="right">12</td>
 </tr>
 <tr class="even">
 <td align="left">2 comercios</td>
@@ -3784,14 +3785,14 @@ equivalentes.</p>
 <tr class="odd">
 <td align="left">total</td>
 <td align="right">172</td>
-<td align="right">10</td>
+<td align="right">12</td>
 </tr>
 </tbody>
 </table>
 <p>El método encontró 30 grupos en los tres comercios y 142 en al menos
 dos. Frente a los 22 productos comparables manuales, la cobertura crece:
 14 productos manuales tienen los tres comercios y el método propone 30
-grupos con tres comercios. Diez grupos fueron validados a mano y están
+grupos con tres comercios. Doce grupos fueron validados a mano y están
 disponibles en la canasta; el resto queda como propuesta para
 revisión.</p>
 <div class="sourceCode" id="cb16"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">&quot;output/figuras/app_emparejamiento.png&quot;</span>)</span></code></pre></div>
@@ -4422,9 +4423,9 @@ partir de <code>comparador_precios.sqlite</code> y de los archivos de
 <ol style="list-style-type: decimal">
 <li><p><strong>Cobertura del emparejamiento.</strong> El método
 automático pasó de 22 productos comparables manuales a 30 grupos con los
-tres comercios y 172 grupos con al menos dos. Diez grupos fueron
-validados a mano y ya pueden agregarse a la canasta; la revisión de 36
-pares estimó una precisión de 94,4 %. La canasta ampliada permite
+tres comercios y 172 grupos con al menos dos. Doce grupos fueron
+validados a mano y ya pueden agregarse a la canasta; la revisión de 42
+pares estimó una precisión de 95,2 %. La canasta ampliada permite
 comparar, por ejemplo, las gomitas Grissly huellitas de 40 g en los tres
 comercios.</p></li>
 <li><p><strong>Qué comercio es más barato con la canasta

@@ -192,15 +192,15 @@ La aplicación muestra "Se buscó: ..." cuando corrige, conserva el texto origin
 
 Para cada anuncio se generan candidatos de otros comercios con la misma marca canónica, la misma unidad y contenido dentro del 3 %. El puntaje final es 50 % similitud textual (coseno TF-IDF de nombres + Jaccard + contención) y 50 % atributos (marca, contenido, unidades, variante). Se rechazan los pares con marca, contenido, unidad, número de unidades o variante incompatibles, y los que no tienen marca o contenido extraídos.
 
-La referencia tiene 50 pares positivos de 22 productos comparables. La precisión contra esa referencia es una cota inferior porque solo contiene los comparables de los talleres anteriores. Se eligió el umbral **0,75** para conservar exhaustividad y se revisaron a mano 36 pares propuestos: 34 validados y 2 rechazados, una precisión manual de **94,4 %**.
+La referencia tiene 50 pares positivos de 22 productos comparables. La precisión contra esa referencia es una cota inferior porque solo contiene los comparables de los talleres anteriores. Se eligió el umbral **0,75** para conservar exhaustividad y se revisaron a mano 42 pares propuestos (30 fuera de la referencia): 40 validados y 2 rechazados, una precisión manual de **95,2 %**.
 
 | Cobertura | Grupos | Validados a mano |
 |---|---:|---:|
-| Tres comercios | 30 | 10 |
+| Tres comercios | 30 | 12 |
 | Dos comercios | 142 | 0 |
-| Total | 172 | 10 |
+| Total | 172 | 12 |
 
-Frente a los 22 productos comparables manuales, el método amplía la cobertura y deja 10 grupos validados disponibles en la canasta. Los grupos no validados quedan como propuesta y no entran a la canasta.
+Frente a los 22 productos comparables manuales, el método amplía la cobertura y deja 12 grupos validados disponibles en la canasta. Los grupos no validados quedan como propuesta y no entran a la canasta.
 
 ---
 
