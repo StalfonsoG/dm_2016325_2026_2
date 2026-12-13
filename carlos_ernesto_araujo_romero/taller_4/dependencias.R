@@ -1,6 +1,7 @@
 # Dependencias del Taller 4.
 # La aplicación conserva las del Taller 2 y agrega Matrix (representaciones
-# dispersas) y pointblank (auditoría del corpus).
+# dispersas). pointblank es opcional: se usa para auditar el corpus si está
+# instalado y no es necesario para ejecutar la aplicación.
 library(shiny)
 library(bslib)
 library(highcharter)
