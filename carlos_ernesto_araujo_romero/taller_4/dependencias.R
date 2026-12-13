@@ -1,0 +1,22 @@
+# Dependencias del Taller 4.
+# La aplicación conserva las del Taller 2 y agrega Matrix (representaciones
+# dispersas) y pointblank (auditoría del corpus).
+library(shiny)
+library(bslib)
+library(highcharter)
+library(DT)
+library(dplyr)
+library(promises)
+library(future)
+library(DBI)
+library(RSQLite)
+library(curl)
+library(jsonlite)
+library(stringr)
+library(purrr)
+library(tibble)
+library(readr)
+library(digest)
+library(htmltools)
+library(Matrix)
+library(testthat)
