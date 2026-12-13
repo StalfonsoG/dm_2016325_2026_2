@@ -96,7 +96,7 @@ Las versiones exactas están en [`renv.lock`](renv.lock) (R 4.6.2, 66 paquetes).
 ## 3. Estructura de archivos
 
 ```text
-Taller_Parcial1/
+taller_1/
 ├── taller_1.Rmd                  # documento reproducible (fuente)
 ├── taller_1.html                 # presentación compilada, autocontenida
 ├── styles.css                    # estilos visuales del informe
