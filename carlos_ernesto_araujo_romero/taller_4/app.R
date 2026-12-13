@@ -717,6 +717,13 @@ server <- function(input, output, session) {
 
   observeEvent(input$agregar_grupo, {
     req(input$grupo_sel)
+    g <- grupos_auto_resumen(con)
+    estado <- g$estado[g$id_grupo == input$grupo_sel]
+    if (length(estado) == 0 || estado[1] != "validada") {
+      showNotification("Solo los grupos validados a mano se pueden agregar a la canasta.",
+                       type = "warning", duration = 6)
+      return()
+    }
     actuales <- input$canasta_productos %||% character()
     updateCheckboxGroupInput(session, "canasta_productos",
                              selected = unique(c(actuales, input$grupo_sel)))
