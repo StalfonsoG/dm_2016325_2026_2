@@ -5,7 +5,6 @@
 Aplicación en **Shiny (R)** que compara precios de **alimentos y snacks** en **Carulla, Éxito y Jumbo**. En esta entrega se amplía la del Taller 2 con tres funcionalidades construidas a partir del nombre de los anuncios: un buscador, el emparejamiento automático de productos entre comercios y un agrupamiento por temas.
 
 - **Aplicación publicada:** https://h6zgrw-daniel0mauricio-vanegas0oliveros.shinyapps.io/taller_4/
-- **Informe en GitHub Pages:** https://dvanegaso.github.io/dm_2016325_2026_2/
 - **Informe en el repositorio:** [`docs/taller_4.html`](docs/taller_4.html), generado a partir de `taller_4.qmd`
 
 ## 1. Cómo ejecutarla
