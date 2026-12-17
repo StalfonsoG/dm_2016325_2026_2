@@ -22,14 +22,6 @@ del Taller 2 (su README quedó en [`README_taller_2.md`](README_taller_2.md)). E
 | Categoría y comercios | Cuidado del bebé · Farmatodo, Jumbo, Éxito (la base del Taller 2, sin nuevo scraping) |
 
 > **Enlace de la aplicación publicada:** https://connect.posit.cloud/juan-sosa-10/content/01a28527-3c60-df00-cded-1fbcc94f1dbc
-
-> ⚠️ **Antes de entregar, lea esto.** Las tres revisiones manuales que pide el enunciado
-> (`referencia_atributos.csv`, `pares_revisados.csv`, `evaluacion_consultas.csv`) las realizó
-> **Claude Code leyendo los nombres de los anuncios**; no hay EAN, SKU ni INVIMA de por medio.
-> Están pensadas para que el estudiante las **audite** (durante la evaluación se repetirán
-> consultas y pares): revise una muestra y cambie lo que no comparta. Si cambia una decisión,
-> edite su script `crear_*.R`, vuelva a correrlo y ejecute `Rscript construir_objetos.R`.
-
 ---
 
 ## 1. Requisitos e instalación
