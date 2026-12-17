@@ -1,6 +1,6 @@
 # Taller 3 · Costo de las internaciones por desprendimiento y desgarro de retina en el SUS (SIH/DATASUS)
 
-Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Andrea Catalina Mora Roa  
+Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Kevin Andrey Perez Olarte  
 Enfermedad: **desprendimiento y desgarro de la retina, CIE-10 H33** (diagnóstico principal) · Lenguaje: **Python**
 
 > ## ⚠️ Estado de esta entrega: LEA ESTO PRIMERO

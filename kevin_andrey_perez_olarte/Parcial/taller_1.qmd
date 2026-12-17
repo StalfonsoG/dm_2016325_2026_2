@@ -1,7 +1,7 @@
 ---
 title: "Comparador de precios de analgésicos, antipiréticos y antiinflamatorios"
 subtitle: "Taller 1 · Minería de Datos (2016325) · Universidad Nacional de Colombia"
-author: "Andrea Catalina Mora Roa"
+author: "Kevin Andrey Perez Olarte"
 date: "Entrega: 08-10-2026"
 lang: es
 jupyter: python3

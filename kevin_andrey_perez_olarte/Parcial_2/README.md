@@ -1,6 +1,6 @@
 # Taller 2 · Aplicación web del comparador de precios (Streamlit)
 
-Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Andrea Catalina Mora Roa  
+Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Kevin Andrey Perez Olarte  
 Categoría 29: analgésicos, antipiréticos y antiinflamatorios · Comercios: La Rebaja, Droguerías Cafam, Locatel Colombia  
 **Lenguaje de todo el proyecto (scraping, acceso a datos, aplicación y pruebas): Python.**
 
