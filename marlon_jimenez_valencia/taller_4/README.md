@@ -151,11 +151,4 @@ Las tablas y columnas nuevas están descritas en `diccionario_datos.md`.
 
 ## Declaración de uso de inteligencia artificial
 
-**Claude Code** (Anthropic) escribió el código de este taller (`texto.py`,
-`reconstruir_texto.py`, las páginas nuevas, las pruebas, el informe y este README) y apoyó el
-análisis. También hizo la **primera revisión** de las planillas de evaluación, leyendo el texto
-completo de cada anuncio: las 57 marcas de relevancia del buscador, los atributos de los 30
-anuncios no comparables de la muestra y las decisiones de los 40 pares del emparejamiento. Esas
-revisiones están identificadas en la columna `revisor` de cada planilla: las que dicen "Claude"
-son de esa primera revisión y las que dicen "Marlon" las confirmó o corrigió Marlon Jiménez
-Valencia.
+**Claude** (Anthropic) fue fundamental en la escritura del código de este taller y en todos los procesos de desarrollo en las funciones de cowork y code
