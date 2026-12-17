@@ -1,5 +1,5 @@
 ## Taller 4
-Enlace de la app: **PENDIENTE**
+Enlace de la app: https://dm201632520262-gemvzdvq5fy6yjjizkbv3h.streamlit.app/
 
     pip install -r requirements.txt
     python construir.py        # reconstruye índice y tablas
