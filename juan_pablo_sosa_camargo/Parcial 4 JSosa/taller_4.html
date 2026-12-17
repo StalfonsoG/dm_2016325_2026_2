@@ -4554,18 +4554,18 @@ Lo que hay que saber antes de leer las cifras
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">tfidf</td>
-<td style="text-align: right;">26.0</td>
-<td style="text-align: right;">28.0</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">29</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">bm25</td>
-<td style="text-align: right;">26.0</td>
-<td style="text-align: right;">28.1</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">29</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">hibrida</td>
-<td style="text-align: right;">32.5</td>
-<td style="text-align: right;">46.0</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">33</td>
 </tr>
 </tbody>
 </table>
@@ -5991,7 +5991,7 @@ Importante
 <ul>
 <li><strong>Términos literales (Q01) y con errores de digitación (Q04).</strong> El mejor anuncio sale primero en las tres estrategias (RR = 1), pero <strong>TF-IDF y BM25 llenan las posiciones 2–5 con otros tamaños (200, 750 ml) o con Muss</strong> (P@5 = 0,2), mientras la <strong>híbrida</strong> trae primero los de 400 mL de Jumbo y Éxito (P@5 = 0,6). Q04 da exactamente lo mismo que Q01: la corrección («shampo johnsn manzanila» → «shampoo johnson manzanilla») deja la consulta idéntica.</li>
 <li><strong>Sinónimo champú/shampoo (Q02) y perfume/colonia (Q03).</strong> Las tres aciertan (P@5 = 1): el diccionario de sinónimos se aplica antes de vectorizar, por lo que la consulta «champú» llega a anuncios que dicen «shampoo». Sin esa unificación no habría coincidencia de palabras (BM25/TF-IDF son léxicos).</li>
-<li><strong>Presentación (Q05, Q10) y marca + tipo + tamaño (Q12).</strong> Las consultas con tamaño dejan en los primeros puestos justo lo pedido; en Q12 sale un resultado de 400 mL en la posición 5 (el siguiente tras agotarse los de 200 mL).</li>
+<li><strong>Presentación (Q05, Q10) y marca + tipo + tamaño (Q12).</strong> Las consultas con tamaño dejan en los primeros puestos justo lo pedido; en Q12 sale un resultado de 400 mL en la posición 5 (el siguiente tras agotarse los de 200 mL). <strong>Limitación con números parecidos (Q10):</strong> tras los tres jabones Dove de 3 × 75 g, las tres estrategias traen en el puesto 4 o 5 un «Jabón de barra JIRAFA para ropa de bebé (750 gr)», que no es lo pedido: en la híbrida los n-gramas de caracteres de «750» comparten trigramas con «75», y el nombre no trae número de unidades que lo descarte. Es el mismo problema de los textos cortos con cifras que se discute en 6.1; una regla que exija igualdad exacta del contenido total (3 × 75 = 225 g) lo evitaría, pero no se incorporó para no cambiar el método ya evaluado.</li>
 <li><strong>General (Q06).</strong> «aceite para bebé»: los 5 primeros son aceites en las tres estrategias; BM25 favorece los nombres cortos («Aceite de masaje Mustela») y la híbrida los de Johnson’s.</li>
 <li><strong>Específica (Q07).</strong> Los tres Muss Kids de manzanilla 400 mL salen primero (RR = 1), pero <strong>a partir de la posición 4 las tres estrategias traen otros Muss</strong> (Muss Baby, otro sabor): el texto no basta para separar las líneas <em>Baby</em> y <em>Kids</em> tras agotarse los exactos.</li>
 <li><strong>Abreviatura (Q11).</strong> «acondicionador kids 2 en 1» encuentra «<strong>Aco</strong> 2 en 1 Kids» de Éxito gracias a la tabla de sinónimos <code>aco → acondicionador</code>.</li>
