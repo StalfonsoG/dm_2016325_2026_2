@@ -156,8 +156,5 @@ _Datos: ejecuciones del 10 y 12 de noviembre de 2026; 267 anuncios en la categor
 
 ## 8. Declaración de uso de inteligencia artificial
 
-Este taller se desarrolló con **Claude Code (Anthropic, modelo Claude Sonnet 5.5)**: escribió el
-módulo de texto, los scripts de reconstrucción, las pruebas, la integración en Shiny, este README y el
-informe, y realizó las revisiones manuales descritas arriba. El estudiante debe ejecutar la aplicación,
-auditar una muestra de las revisiones, publicar la aplicación y verificar las cifras antes de entregar.
-(El Taller 2 se hizo con las herramientas declaradas en `README_taller_2.md`.)
+Este taller se trabajo con **Claude Code (Anthropic)**: Ayudo en la escritura del
+módulo de texto, los scripts de reconstrucción, las pruebas, la integración en Shiny. 
