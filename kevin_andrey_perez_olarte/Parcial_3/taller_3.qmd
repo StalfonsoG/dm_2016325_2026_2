@@ -1,7 +1,7 @@
 ---
 title: "¿Cuánto cuesta una internación por desprendimiento o desgarro de retina en el SUS y qué la encarece?"
 subtitle: "Taller 3 · Minería de Datos (2016325) · Universidad Nacional de Colombia"
-author: "Andrea Catalina Mora Roa"
+author: "Kevin Andrey Perez Olarte"
 date: "Entrega: 04-12-2026"
 lang: es
 jupyter: python3
@@ -94,7 +94,7 @@ Se incluye toda la categoría de tres caracteres **H33**, tal como quedó regist
 
 ```{python}
 #| echo: false
-display(HTML('<div class="aviso"><b>Registro:</b> la enfermedad (H33, desprendimiento y desgarro de la retina) figura en la planilla del curso a nombre de Andrea Catalina Mora Roa. Se contrastó con el corte de la planilla disponible y no se solapa con otra estudiante. Si se cambiara, modifique <code>ENFERMEDAD</code> y <code>CID_PREFIJOS</code> en <code>config.py</code> y vuelva a ejecutar todo.</div>'))
+display(HTML('<div class="aviso"><b>Registro:</b> la enfermedad (H33, desprendimiento y desgarro de la retina) figura en la planilla del curso a nombre de Kevin Andrey Perez Olarte. Se contrastó con el corte de la planilla disponible y no se solapa con otra estudiante. Si se cambiara, modifique <code>ENFERMEDAD</code> y <code>CID_PREFIJOS</code> en <code>config.py</code> y vuelva a ejecutar todo.</div>'))
 ```
 
 # Datos y descarga

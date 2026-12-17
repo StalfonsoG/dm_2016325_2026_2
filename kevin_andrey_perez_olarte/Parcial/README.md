@@ -1,6 +1,6 @@
 # Taller 1 · Comparador de precios de analgésicos, antipiréticos y antiinflamatorios
 
-Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Andrea Catalina Mora Roa
+Minería de Datos (2016325) · Universidad Nacional de Colombia · Autora: Kevin Andrey Perez Olarte
 Categoría 29 · Comercios: La Rebaja, Droguerías Cafam, Locatel Colombia.
 
 ## Estructura
