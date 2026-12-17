@@ -10,7 +10,7 @@ datos); su documentación está en [`../taller_2/README.md`](../taller_2/README.
 
 ## Aplicación publicada
 
-**Enlace:** _(pendiente: se agrega cuando la app esté publicada en Streamlit Community Cloud)_
+**Enlace:** https://marlonjimenezvalencia-piskqz4kz7sedqvbwfscbu.streamlit.app
 
 ## Qué hay de nuevo en la aplicación
 
