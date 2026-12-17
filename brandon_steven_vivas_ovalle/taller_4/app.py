@@ -2,6 +2,7 @@
 app.py - Punto de entrada de la aplicación (Streamlit multipágina).
 Ejecutar:  streamlit run app.py
 """
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import streamlit as st
 
 st.set_page_config(page_title="Comparador de precios · Cuidado del bebé", page_icon="🧷", layout="wide")
